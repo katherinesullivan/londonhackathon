@@ -19,6 +19,8 @@ via_ir = true
 fuji = "${AVALANCHE_FUJI_RPC}"
 avalanche = "${AVALANCHE_MAINNET_RPC}"
 localhost = "http://localhost:8545"
+dispatch = "https://subnets.avax.network/dispatch/testnet/rpc"
+
 
 # Etherscan API configuration for verification - uncomment for contract verification
 # [etherscan]

@@ -18,8 +18,8 @@ help:
 
 install:
 	@echo "Installing dependencies..."
-	@forge install OpenZeppelin/openzeppelin-contracts@v4.9.3 --no-commit
-	@forge install smartcontractkit/chainlink --no-commit
+	@forge install OpenZeppelin/openzeppelin-contracts@v4.9.3
+	@forge install smartcontractkit/chainlink 
 	@echo "Dependencies installed!"
 
 build:
@@ -43,11 +43,11 @@ deploy-local:
 	@anvil --fork-url $(AVALANCHE_FUJI_RPC) &
 	@sleep 3
 	@echo "Deploying to local..."
-	@forge script script/Deploy.s.sol --rpc-url http://localhost:8545 --broadcast
+	@forge script script/Deploy.s.sol:DeployScript --broadcast --rpc-url http://localhost:8545 
 
 deploy-fuji:
 	@echo "Deploying to Fuji testnet..."
-	@forge script script/Deploy.s.sol --rpc-url $(AVALANCHE_FUJI_RPC) --broadcast --verify
+	@forge script ./Deploy.s.sol:DeployScript --rpc-url $(AVALANCHE_FUJI_RPC) --broadcast --verify
 
 clean:
 	@echo "Cleaning build artifacts..."

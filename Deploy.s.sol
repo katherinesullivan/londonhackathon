@@ -2,8 +2,8 @@
 pragma solidity ^0.8.20;
 
 import "forge-std/Script.sol";
-import "src/CrossChainSwapRouter.sol";
-import "src/LiquidityAggregator.sol";
+import "./src/CrossChainSwapRouter.sol";
+import "./src/LiquidityAggregator.sol";
 
 contract DeployScript is Script {
     // Fuji testnet addresses
